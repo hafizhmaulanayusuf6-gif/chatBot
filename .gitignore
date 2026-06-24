@@ -1,0 +1,5 @@
+# Jangan upload file rahasia
+.env
+
+# Jangan upload folder dependensi (biar ringan)
+node_modules/

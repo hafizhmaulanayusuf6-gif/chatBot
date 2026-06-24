@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatbot AI - Groq</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <!-- Header -->
+      <div class="chat-header">
+        <div class="header-content">
+          <span class="bot-avatar">🤖</span>
+          <div>
+            <h2>Chatbot AI</h2>
+            <p class="status">● Online</p>
+          </div>
+        </div>
+        <button class="clear-btn" id="clearBtn" title="Hapus percakapan">
+          🗑️
+        </button>
+      </div>
+
+      <!-- Chat Box -->
+      <div class="chat-box" id="chatBox">
+        <!-- Pesan akan muncul di sini -->
+      </div>
+
+      <!-- Input Area -->
+      <div class="chat-input">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Ketik pesan..."
+          autofocus
+        />
+        <button id="sendBtn">Kirim</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
